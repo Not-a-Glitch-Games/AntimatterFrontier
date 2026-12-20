@@ -1,0 +1,20 @@
+﻿{
+  "id": "antimatter_frontier:antimatter_cruiser",
+  "name": "Antimatter Cruiser",
+  "description": "Fast long-range deep space exploration vessel.",
+  "requiredTech": "antimatter_frontier:antimatter_drives",
+  "hull": 320,
+  "speed": 2.6,
+  "orbitalStation": false,
+  "costs": {
+    "solarsim:structurals": 120,
+    "antimatter_frontier:antimatter": 10
+  },
+  "upkeep": {
+    "solarsim:credits": 5
+  },
+  "dailyProduction": {
+    "solarsim:science": 2
+  }
+}
+

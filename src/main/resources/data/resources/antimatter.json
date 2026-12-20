@@ -1,0 +1,11 @@
+﻿{
+  "id": "antimatter_frontier:antimatter",
+  "name": "Antimatter",
+  "shortCode": "AM",
+  "color": "#FFE040FB",
+  "startingAmount": 12.0,
+  "tradeValue": 25.0,
+  "hudVisible": true,
+  "defaultDailyPerColony": 0.5
+}
+

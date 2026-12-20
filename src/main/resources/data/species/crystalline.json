@@ -1,0 +1,21 @@
+﻿{
+  "id": "antimatter_frontier:crystalline",
+  "name": "Crystalline",
+  "description": "Silicon-based harmonic beings who thrive on barren rock worlds.",
+  "accentColor": "#FF00E5FF",
+  "zoneFit": {
+    "ocean": 0.05,
+    "land": 0.55,
+    "rock": 1.0
+  },
+  "worldTypeFit": {
+    "rocky": 0.95,
+    "desert": 0.8,
+    "ocean": 0.25,
+    "terran": 0.75
+  },
+  "modifiers": {
+    "SCIENCE_RATE_MULT": 1.15
+  }
+}
+

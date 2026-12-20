@@ -1,0 +1,21 @@
+﻿{
+    "id":  "antimatter_frontier:antimatter_stipend",
+    "name":  "Antimatter Stipend",
+    "trigger":  "day_elapsed",
+    "condition":  {
+                      "everyDays":  15,
+                      "minDay":  15,
+                      "techId":  "antimatter_frontier:antimatter_drives"
+                  },
+    "actions":  [
+                    {
+                        "type":  "add_resource",
+                        "targetId":  "antimatter_frontier:antimatter",
+                        "amount":  2.0
+                    },
+                    {
+                        "type":  "toast",
+                        "message":  "Antimatter containment yielded +2 AM"
+                    }
+                ]
+}
