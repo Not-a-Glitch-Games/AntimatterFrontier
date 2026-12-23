@@ -1,7 +1,7 @@
 {
   "id": "antimatter_frontier",
   "name": "Antimatter Frontier",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "apiVersion": "0.1.0",
   "minGameVersion": "0.8.8c8.7-snapshot2",
   "side": "universal",

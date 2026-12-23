@@ -2,11 +2,11 @@ plugins {
     id("net.notaglitch.solarsim.mod") version "0.1.2-0.8.8c8.7-snapshot2"
 }
 group = "net.notaglitch.solarsim.antimatterfrontier"
-version = "0.2.0"
+version = "0.2.1"
 solarsim {
     modId.set("antimatter_frontier")
     modName.set("Antimatter Frontier")
-    modVersion.set("0.2.0")
+    modVersion.set("0.2.1")
     sdkVersion.set("0.1.2-0.8.8c8.7-snapshot2")
     minGameVersion.set("0.8.8c8.7-snapshot2")
     side.set("universal")
