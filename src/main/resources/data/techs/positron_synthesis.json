@@ -1,0 +1,11 @@
+{
+  "id": "antimatter_frontier:positron_synthesis",
+  "name": "Positron Synthesis",
+  "description": "Colliders that make antimatter faster than it escapes. Unlocks the Containment Ring.",
+  "era": 2,
+  "scienceCost": 240,
+  "prerequisites": [
+    "antimatter_frontier:antimatter_drives"
+  ],
+  "icon": "icons/positron_synthesis.png"
+}

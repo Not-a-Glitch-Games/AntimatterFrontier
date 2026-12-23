@@ -1,0 +1,6 @@
+{
+  "target": "solarsim:composite_hull",
+  "properties": {
+    "toughness": 1.4
+  }
+}

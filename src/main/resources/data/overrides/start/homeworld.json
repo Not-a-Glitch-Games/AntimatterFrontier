@@ -1,0 +1,6 @@
+{
+  "target": "solarsim:homeworld",
+  "properties": {
+    "exotics": 15
+  }
+}

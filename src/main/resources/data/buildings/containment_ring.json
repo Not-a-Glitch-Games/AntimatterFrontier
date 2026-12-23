@@ -1,0 +1,18 @@
+{
+  "id": "antimatter_frontier:containment_ring",
+  "name": "Containment Ring",
+  "description": "A collider and magnetic trap that makes antimatter every day.",
+  "costs": {
+    "solarsim:credits": 120,
+    "solarsim:structurals": 80
+  },
+  "upkeep": {
+    "solarsim:credits": 3,
+    "solarsim:volatiles": 1
+  },
+  "dailyProduction": {
+    "antimatter_frontier:antimatter": 0.6
+  },
+  "requiredTech": "antimatter_frontier:positron_synthesis",
+  "maxLevel": 5
+}

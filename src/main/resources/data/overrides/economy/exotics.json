@@ -1,0 +1,6 @@
+{
+  "target": "solarsim:exotics",
+  "properties": {
+    "tradeMultiplier": 1.25
+  }
+}

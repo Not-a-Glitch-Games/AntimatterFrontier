@@ -1,0 +1,4 @@
+{"visuals": [
+  {"type": "sound", "target": "solarsim:sfx/jump", "file": "sfx/jump.ogg", "volume": 0.9},
+  {"type": "music", "target": "solarsim:music/galaxy", "intro": "music/frontier_in.ogg", "loop": "music/frontier_loop.ogg", "outro": "music/frontier_out.ogg", "volume": 0.8}
+]}

@@ -1,4 +1,4 @@
-﻿{
+{
   "id": "antimatter_frontier:antimatter_drives",
   "name": "Antimatter Drives",
   "description": "High-impulse plasma containment drives increasing fleet speed by 40%.",
@@ -8,6 +8,8 @@
   "modifiers": {
     "CRAFT_SPEED_MULT": 1.4
   },
-  "unlocksCraft": ["antimatter_frontier:antimatter_cruiser"]
+  "unlocksCraft": [
+    "antimatter_frontier:antimatter_cruiser"
+  ],
+  "icon": "icons/antimatter_drives.png"
 }
-

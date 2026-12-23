@@ -1,4 +1,4 @@
-﻿{
+{
   "id": "antimatter_frontier:antimatter_cruiser",
   "name": "Antimatter Cruiser",
   "description": "Fast long-range deep space exploration vessel.",
@@ -15,6 +15,6 @@
   },
   "dailyProduction": {
     "solarsim:science": 2
-  }
+  },
+  "icon": "icons/antimatter_cruiser.png"
 }
-

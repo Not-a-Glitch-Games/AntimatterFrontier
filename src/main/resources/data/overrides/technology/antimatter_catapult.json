@@ -1,0 +1,7 @@
+{
+  "target": "solarsim:antimatter_catapult",
+  "properties": {
+    "jumpRange": 3,
+    "launchDeltaV": 26
+  }
+}

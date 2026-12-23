@@ -1,0 +1,7 @@
+{
+  "target": "solarsim:pirates",
+  "properties": {
+    "raiderBounty": 90,
+    "baseBounty": 900
+  }
+}

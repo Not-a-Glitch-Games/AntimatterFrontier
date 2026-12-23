@@ -1,0 +1,4 @@
+{"visuals": [
+  {"type": "effect", "id": "antimatter_frontier:annihilation", "count": 90, "seconds": 1.1, "speed": 190, "size": 9, "endSize": 1, "color": "#FFFFF5FF", "endColor": "#00D85AF4", "sprite": "effects/spark.png"},
+  {"type": "effect", "id": "antimatter_frontier:contained", "count": 28, "seconds": 0.9, "speed": 60, "size": 5, "endSize": 0, "color": "#FF46D9FF", "endColor": "#007562C6", "gravity": -40, "sprite": "effects/spark.png"}
+]}

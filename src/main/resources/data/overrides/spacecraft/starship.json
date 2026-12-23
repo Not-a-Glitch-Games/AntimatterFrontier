@@ -1,0 +1,6 @@
+{
+  "target": "solarsim:starship",
+  "properties": {
+    "launchMass": 1.6
+  }
+}

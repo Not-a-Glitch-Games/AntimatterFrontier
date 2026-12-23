@@ -1,0 +1,7 @@
+{
+  "target": "solarsim:missiles",
+  "properties": {
+    "strength": 3,
+    "exoticsCost": 15
+  }
+}

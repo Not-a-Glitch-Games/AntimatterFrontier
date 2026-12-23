@@ -1,0 +1,8 @@
+{"visuals": [
+  {"type": "icon", "target": "antimatter_frontier:antimatter", "image": "icons/antimatter.png"},
+  {"type": "icon", "target": "antimatter_frontier:antimatter_drives", "image": "icons/antimatter_drives.png"},
+  {"type": "icon", "target": "antimatter_frontier:positron_synthesis", "image": "icons/positron_synthesis.png"},
+  {"type": "icon", "target": "antimatter_frontier:crystalline", "image": "icons/crystalline.png"},
+  {"type": "icon", "target": "antimatter_frontier:antimatter_cruiser", "image": "icons/antimatter_cruiser.png"},
+  {"type": "icon", "target": "solarsim:antimatter_catapult", "image": "icons/antimatter_catapult.png"}
+]}
