@@ -1,6 +1,6 @@
 # Antimatter Frontier
 
-An example mod for SolarSim Civ that uses the modding systems added in snapshot2. It needs game `0.8.8c8.7-snapshot2` or later, which is not released yet.
+An example mod for SolarSim Civ that uses the modding systems added in snapshot2. It needs game `0.8.8c8.7-snapshot2` or later, which is a testing build.
 
 ## What it adds
 
@@ -17,7 +17,7 @@ The lab needs Java, so it is on Android and desktop only. Everything else is dat
 
 ## Building
 
-Install SDK `0.1.2-0.8.8c8.7-snapshot2` to Maven Local, then:
+The build downloads SDK `0.1.2-0.8.8c8.7-snapshot2` from the SolarSim Maven repository:
 
     gradlew.bat test buildMod
 
