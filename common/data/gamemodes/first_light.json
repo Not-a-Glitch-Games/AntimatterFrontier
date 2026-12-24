@@ -1,0 +1,17 @@
+{
+  "id": "antimatter_frontier:first_light",
+  "name": "First Light",
+  "description": "Be the first to master antimatter. You have 900 days to learn to make it and to fill your traps. Every 30 days, cosmic rays bring a little of it.",
+  "setup": { "stars": 200, "rivals": true },
+  "start": { "resources": { "solarsim:credits": 1500, "antimatter_frontier:antimatter": 0 } },
+  "rules": {
+    "modifiers": { "SCIENCE_RATE_MULT": 1.25 },
+    "off": ["ascension"],
+    "only": ["antimatter_frontier:cosmic_rain"]
+  },
+  "victory": [
+    { "type": "tech", "target": "antimatter_frontier:positron_synthesis" },
+    { "type": "resource", "target": "antimatter_frontier:antimatter", "amount": 300 }
+  ],
+  "defeat": [{ "type": "home_lost" }, { "type": "day", "amount": 900 }]
+}

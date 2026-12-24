@@ -1,0 +1,7 @@
+{
+  "target": "solarsim:relations",
+  "properties": {
+    "instituteResearchBonus": 0.12,
+    "demandFrequency": 1.5
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "antimatter_frontier:annihilation_plant",
+  "name": "Annihilation Plant",
+  "description": "Burns antimatter for power and sells what the colony doesn't need.",
+  "costs": {
+    "solarsim:credits": 160,
+    "solarsim:structurals": 60
+  },
+  "upkeep": {
+    "antimatter_frontier:antimatter": 0.8
+  },
+  "dailyProduction": {
+    "solarsim:credits": 14,
+    "solarsim:science": 1
+  },
+  "requiredTech": "antimatter_frontier:positron_synthesis",
+  "maxLevel": 3
+}

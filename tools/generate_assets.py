@@ -14,12 +14,19 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-RES = Path(__file__).resolve().parent.parent / "src/main/resources"
-ASSETS, VISUALS = RES / "assets", RES / "data/visuals"
-WORK = Path(__file__).resolve().parent.parent / "build/generated-wav"
+ROOT = Path(__file__).resolve().parent.parent
+COMMON, FULL = ROOT / "common", ROOT / "full/src/main/resources"  # for both flavors, and what only the lab uses
+LAB = ("fonts/", "effects/", "sfx/drive", "sfx/contained", "sfx/annihilation")
+WORK = ROOT / "build/generated-wav"
 TAU = 2 * math.pi
 
 NIGHT, VIOLET, MAGENTA, CYAN, WHITE = (13, 16, 41), (117, 98, 198), (216, 90, 244), (70, 217, 255), (255, 245, 255)
+
+
+def asset(name):
+    path = (FULL if name.startswith(LAB) else COMMON) / "assets" / name
+    path.parent.mkdir(parents=True, exist_ok=True)
+    return path
 
 
 def hexa(rgb, a=255):
@@ -243,9 +250,7 @@ def spark():
 
 
 def png(name, pixels):
-    path = ASSETS / name
-    path.parent.mkdir(parents=True, exist_ok=True)
-    Image.fromarray(pixels, "RGBA").save(path, optimize=True)
+    Image.fromarray(pixels, "RGBA").save(asset(name), optimize=True)
 
 
 # ---------------------------------------------------------------- sound: sums of sines and filtered noise
@@ -254,8 +259,7 @@ RATE = 44100
 
 
 def ogg(name, left, right, quality):
-    path, wav = ASSETS / name, WORK / (Path(name).stem + ".wav")
-    path.parent.mkdir(parents=True, exist_ok=True)
+    path, wav = asset(name), WORK / (Path(name).stem + ".wav")
     WORK.mkdir(parents=True, exist_ok=True)
     data = (np.clip(np.column_stack([left, right]), -1, 1) * 32767).astype("<i2")
     with wave.open(str(wav), "wb") as w:
@@ -422,7 +426,7 @@ def ttf(name, unit=130, weight=78):
     font = bytearray(head + body)
     where = at + body.index(tables[b"head"]) + 8
     font[where:where + 4] = struct.pack(">L", (0xB1B0AFBA - check(bytes(font))) & 0xFFFFFFFF)
-    path = ASSETS / name
+    path = asset(name)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(font)
 
@@ -445,10 +449,11 @@ def visuals():
                     {"type": "effect", "id": own + "contained", "count": 28, "seconds": 0.9, "speed": 60, "size": 5, "endSize": 0,
                      "color": hexa(CYAN), "endColor": hexa(VIOLET, 0), "gravity": -40, "sprite": "effects/spark.png"}],
     }
-    VISUALS.mkdir(parents=True, exist_ok=True)
     for name, entries in files.items():
         lines = ",\n".join("  " + json.dumps(e) for e in entries)
-        (VISUALS / (name + ".json")).write_text('{"visuals": [\n' + lines + "\n]}\n", encoding="utf-8", newline="\n")
+        folder = (FULL if name == "effects" else COMMON) / "data/visuals"
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / (name + ".json")).write_text('{"visuals": [\n' + lines + "\n]}\n", encoding="utf-8", newline="\n")
 
 
 def main():
@@ -457,14 +462,15 @@ def main():
         png("icons/%s.png" % name, make().pixels())
     png("ships/plasma.png", np.vstack([np.hstack([plasma_frame((4 * r + c) / 16) for c in range(4)]) for r in range(4)]))
     png("effects/spark.png", spark().pixels())
-    (ASSETS / "ships/containment_ring.obj").write_text(torus_obj(), encoding="utf-8", newline="\n")
+    asset("ships/containment_ring.obj").write_text(torus_obj(), encoding="utf-8", newline="\n")
     ttf("fonts/frontier.ttf")
     sounds()
     music()
     visuals()
-    for p in sorted(ASSETS.rglob("*")):
-        if p.is_file():
-            print("%8d  %s" % (p.stat().st_size, p.relative_to(ASSETS).as_posix()))
+    for assets in (COMMON / "assets", FULL / "assets"):
+        for p in sorted(assets.rglob("*")):
+            if p.is_file():
+                print("%8d  %s" % (p.stat().st_size, p.relative_to(ROOT).as_posix()))
 
 
 if __name__ == "__main__":

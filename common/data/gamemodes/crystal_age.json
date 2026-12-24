@@ -1,0 +1,13 @@
+{
+  "id": "antimatter_frontier:crystal_age",
+  "name": "Crystal Age",
+  "description": "Lead the Crystalline through a galaxy with few living worlds. You know Antimatter Drives from the start. Win with the Ascension Gate.",
+  "setup": { "habitable": 15, "species": "antimatter_frontier:crystalline" },
+  "start": {
+    "resources": { "antimatter_frontier:antimatter": 40 },
+    "techs": ["antimatter_frontier:antimatter_drives"],
+    "worlds": [{ "jumps": 1, "population": 20, "mine": 1 }]
+  },
+  "rules": { "modifiers": { "FOOD_INCOME_MULT": 0.9 }, "overrides": true },
+  "defeat": [{ "type": "home_lost" }]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "antimatter_frontier:cosmic_rain",
+  "name": "Cosmic Rain",
+  "trigger": "day_elapsed",
+  "condition": { "everyDays": 30, "minDay": 30 },
+  "actions": [
+    { "type": "add_resource", "targetId": "antimatter_frontier:antimatter", "amount": 4 },
+    { "type": "toast", "message": "Cosmic rays brought +4 AM" }
+  ]
+}
